@@ -1,0 +1,27 @@
+# Environment variables
+.env
+*.env.local
+
+# Build artifacts
+/bin/
+/dist/
+/*.exe
+/*.exe~
+*.exe
+*.out
+*.app
+
+# Go workspace files
+go.work
+go.work.sum
+
+# IDE / editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
